@@ -1,0 +1,24 @@
+# <Song title>: vocal project
+
+Copy this to `CLAUDE.md` in your song folder and fill it in. The agent reads it at the start of every session.
+
+## The song
+- Key and scale: <e.g. A minor>. Tempo: <bpm>. Length: <m:ss>.
+- Sections with start and end times in seconds: <verse1 25.6-41.2, chorus 70.5-106.0, ...>
+- Lyrics, one line per sung line, grouped by section: `lyrics.txt`
+
+## Files
+- `song/instrumental.wav`, `song/guide_vocal.wav` (the AI singer's vocal stem, STEREO), `song/backing_vocals.wav`
+- `rec/raw/` my recordings as they came out of the DAW. Never edit or delete these.
+- `rec/takes/<section>/` cut takes, scores, picks, comps
+- `build/` the tools you write. `render/` finished audio.
+
+## How to work with me
+- I am a musician, not a programmer. Explain in plain words; give me one thing to click or run.
+- You cannot hear. Say what you measured, and say plainly when a question needs my ears.
+- When I flag a lyric or a time, inspect the audio I listened to before changing anything.
+- In my lyric flags, CAPITAL letters mark the bad sound ("cofFIn" = the "fi" is wrong).
+- Pronunciation is part of the performance: match vowel and consonant choices, not only pitch and timing.
+- Never overwrite a comp I approved. Keep a dated backup before every rebuild.
+- Heavy jobs (training, conversion) run on the GPU machine: <how to reach it>. Everything else runs here.
+- <Path 2 only> The released vocal must contain no generative audio. Models may listen and score; they never write sound.
