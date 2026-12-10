@@ -2,6 +2,8 @@
 
 **Goal:** fix one note or one late word by hand, without opening a DAW.
 
+**Full layout, control by control, with the reasons:** `tools/vocal-editor.md`. Give that page to your agent with this prompt.
+
 ## Prompt
 
 ```

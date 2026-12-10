@@ -2,6 +2,8 @@
 
 **Goal:** no model wins every word. Put every render on one clock and choose per word.
 
+**Full layout, control by control, with the reasons:** `tools/word-optimiser.md`. Give that page to your agent with this prompt.
+
 ## Prompt
 
 ```

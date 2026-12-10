@@ -2,6 +2,8 @@
 
 **Goal:** balance the vocal against the track section by section, by ear, then render the song.
 
+**Full layout, control by control, with the reasons:** `tools/song-leveller.md`. Give that page to your agent with this prompt.
+
 ## Prompt
 
 ```

@@ -2,6 +2,8 @@
 
 **Goal:** a page where you audition takes line by line in the song, pick, and hear the comp with tuning and effects.
 
+**Full layout, control by control, with the reasons:** `tools/take-picker.md`. Give that page to your agent with this prompt.
+
 ## Prompt
 
 ```

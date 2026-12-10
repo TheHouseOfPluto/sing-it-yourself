@@ -46,6 +46,7 @@ prompts/
   4-real-takes/    similarity score, real-takes engine, word picker, pronunciation and delivery, artifact check
   5-mix/           effects matched to a reference, de-esser, double and harmony, vocals-vs-music leveller
   6-finish/        export for a DAW or mix engineer, mastering
+tools/             what each finished tool looks like: every section and control, and why it is there
 guides/
   recording.md           how to record takes and training data that work
   sounds-wrong.md        what you hear -> where to look
@@ -58,6 +59,18 @@ reference/
   glossary.md      comping, DAW, de-esser, pitch line and the rest
 TESTED.md          which prompts have been run, on what
 ```
+
+## The tools
+
+| Tool | You work in | It answers |
+|---|---|---|
+| [Take picker](tools/take-picker.md) | lines | Which take of this line, and how should the section sound? |
+| [Word optimiser](tools/word-optimiser.md) | words | Which render or take sings this word best? |
+| [Vocal editor](tools/vocal-editor.md) | notes | Fix this one flat note or late word |
+| [Word picker](tools/word-picker.md) | words, real takes only | Which of my recordings is closest to the version I like? |
+| [Song leveller](tools/song-leveller.md) | sections | Does the vocal sit right against the music throughout? |
+
+`tools/README.md` shows how they connect.
 
 ## When it sounds wrong
 

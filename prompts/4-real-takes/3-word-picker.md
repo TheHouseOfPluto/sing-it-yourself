@@ -2,6 +2,8 @@
 
 **Goal:** the engine's scores can't hear what you hear. Put your ear in the loop: it ranks, you choose, it builds.
 
+**Full layout, control by control, with the reasons:** `tools/word-picker.md`. Give that page to your agent with this prompt.
+
 ## Prompt
 
 ```

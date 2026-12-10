@@ -20,6 +20,9 @@ Find out, by looking first and asking only what you cannot see:
 2. `prompts/0-setup/0-first-result-in-an-hour.md` on the person's own song, so they hear something today.
 3. Then the path they choose. When they say something sounds wrong, start from `guides/sounds-wrong.md`.
 
+The pages in `tools/` describe each finished tool section by section, with the reason for every control. Build
+from the prompt and the matching tool page together, and write a plain-words tooltip for every control.
+
 ## How to tailor
 - Build only the tools this person needs next. Nobody needs all 22 on day one.
 - Every number in the prompts (thresholds, weights, crossfade lengths, ports) is a default from one voice.
