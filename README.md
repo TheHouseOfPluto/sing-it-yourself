@@ -22,7 +22,19 @@ only have a finished mix, `prompts/0-setup/3-from-a-mixed-file.md` splits it.
 | Start at | `prompts/1-voice-model` | `prompts/2-recording`, then `prompts/4-real-takes` |
 
 Path 2 can use a Path 1 render as its **target** (the thing your real takes are matched to) without any of it ending
-up in the audio.
+up in the audio. The voice model is optional even for that: you can comp your real takes straight against the
+guide singer and never train anything.
+
+## Why prompts and not code
+
+- **You can read them.** A prompt is plain English. If something in it looks wrong or dodgy, you can see it, which
+  is not true of a stranger's install script.
+- **The result fits you.** The agent builds for your machine, your DAW and your song, instead of you bending to
+  someone else's setup.
+- **The tool is yours to change.** If a button is in the wrong place or a screen confuses you, ask the agent what it
+  does or tell it to move it. The layouts in `tools/` are one person's workflow, not a spec.
+- **Your voice stays with you.** Recordings, training data and the model live on your own machine unless you choose
+  to rent a GPU.
 
 ## How to use a prompt
 
@@ -40,7 +52,7 @@ agent to check your setup and tailor them to you; most agents read it on their o
 ```
 prompts/
   0-setup/         first result in an hour, project brief, machine setup, starting from a mixed file
-  1-voice-model/   training data, coverage chart, training, clean conversion, comparing models
+  1-voice-model/   training data, coverage chart, training, clean conversion, comparing models, training by technique
   2-recording/     finding recordings inside your DAW project, cutting takes out of a loop recording, lyric timing
   3-comping/       scoring takes, take picker, word optimiser (mixing models per word), vocal editor
   4-real-takes/    similarity score, real-takes engine, word picker, pronunciation and delivery, artifact check

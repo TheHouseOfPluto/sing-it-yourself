@@ -10,5 +10,6 @@ prompt text was run from scratch by a fresh agent. Add a row when you run one.
 | `0-setup/2-machine-setup` | not run; Windows untested | | | |
 | `0-setup/3-from-a-mixed-file` | not run | | | |
 | `2-recording/0-find-recordings` | Logic and GarageBand built and used; Ableton, Reaper, Pro Tools untested | | | |
+| `1-voice-model/6-training-data-by-technique` | chart by technique built and used; the full pipeline is a design, not yet built | | | |
 | `6-finish/1-export-for-a-daw` | tool built and used; prompt not run fresh | | | |
 | `6-finish/2-master` | chain used on released songs; prompt not run fresh | | | |

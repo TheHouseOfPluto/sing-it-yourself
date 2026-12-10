@@ -48,7 +48,8 @@ install command before running it, and never install Python packages into the sy
    - Apple Silicon or a smaller card: conversion and all the picking, scoring and mixing tools; training is slow
    - CPU only: the picking, scoring and mixing tools
    If training is not practical here, give me the two options (a second machine reached over ssh, or renting a GPU
-   by the hour) and what each needs from me. Start nothing paid without asking.
+   by the hour) and what each needs from me. Start nothing paid without asking. If I rent, my recordings and the
+   model leave my machine: tell me what is uploaded, and delete it from the rented machine when the job ends.
 
 7. Finish with a self-test script, build/check_env.py, that imports every package, runs ffmpeg and rubberband on a
    one-second test tone, pitch-shifts it, and prints PASS or the exact thing that is missing. I will run it again

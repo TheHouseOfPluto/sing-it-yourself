@@ -19,6 +19,12 @@ Pointers to check, not legal advice. Rules change; read the current terms yourse
 - Imitating a recognisable artist's voice is a different thing from using your own, legally and ethically. This
   repo is for your own.
 
+## Your voice is personal data
+- A voice model is a copy of your voice. Keep recordings, training sets and checkpoints on your own machine, and
+  think before uploading them to a hosted training service: read what it keeps and what it may do with it.
+- If you rent a GPU, delete the data and the model from it when the job is done.
+- Don't publish your model unless you are happy for anyone to sing as you.
+
 ## A simple labelling habit
 State it per release: vocals (sung by you / AI-assisted in your voice / generated), music (played / generated),
 lyrics (written by you / assisted). One line in the description is enough.
