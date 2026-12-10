@@ -4,6 +4,9 @@ These are the prompts behind a workflow for replacing an AI singer (Suno and sim
 through a voice model trained on you, or with nothing but your real recorded takes. You don't download the tools.
 You paste a prompt into a coding agent (Claude Code or similar) and it builds the tool on your machine, for your song.
 
+**Watch:** [How I replaced the AI singer with my own voice](https://youtu.be/kxqUp277u4c) (19 min) shows the tools these
+prompts build and where each approach works and fails.
+
 Each prompt carries the parts that took weeks to find: what to measure, the formulas, the settings, and the mistakes
 that make a result sound robotic.
 
