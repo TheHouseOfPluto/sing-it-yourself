@@ -50,15 +50,24 @@ tools/             what each finished tool looks like: every section and control
 guides/
   recording.md           how to record takes and training data that work
   sounds-wrong.md        what you hear -> where to look
+  coaching.md            using the scores to learn why a take is not working
+  where-to-stop.md       four finished results, from voice clone to real takes only
   what-it-costs.md       time, money and disk
   rights-and-labelling.md
 reference/
   metrics.md       every score and formula in one place
   recipes.md       conversion settings, from naive to clean, with what each step fixes
+  dry-input.md     from vocal stem to dry lead, and proving the model was given it
+  effects.md       the effects chain stage by stage, and how each part is measured
   lessons.md       what went wrong and why
   glossary.md      comping, DAW, de-esser, pitch line and the rest
 TESTED.md          which prompts have been run, on what
 ```
+
+## You can stop early
+
+A clean voice clone is a finished result. So is the clone with the three words it got wrong re-recorded by you and
+stitched in, which is where most people should aim first. `guides/where-to-stop.md` lays out the four stopping points.
 
 ## The tools
 

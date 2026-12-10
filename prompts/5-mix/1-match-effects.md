@@ -2,6 +2,8 @@
 
 **Goal:** your dry vocal sitting in the track the way the AI singer's did, with knobs to take it somewhere else.
 
+**The whole chain, stage by stage, with how each part is measured:** `reference/effects.md`. Give it to your agent with this prompt.
+
 ## Prompt
 
 ```

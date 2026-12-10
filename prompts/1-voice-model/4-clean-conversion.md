@@ -5,6 +5,8 @@
 Most "AI voice sounds bad" comes from three things, in this order: reverb and backing vocals in the input, a broken
 pitch line, and index settings. See `reference/recipes.md` for what each step fixes.
 
+**Why dry, how to get there, and how to prove the model was really given the dry file:** `reference/dry-input.md`.
+
 ## Prompt
 
 ```
@@ -23,7 +25,10 @@ Convert song/guide_vocal.wav to my voice with model <name>, using the clean reci
 4. Also render the naive version (raw stem, tracker pitch, index 0.75, protect 0.33) so I can hear the difference.
 5. Measure both against the dry lead in 6-second windows: wrong notes (sung frames over a semitone from the
    repaired line), lost notes (sung frames with no pitch in the output), sound where the lead is silent.
-6. Level-match everything and give me a page with the source, naive and clean, per section.
+6. Prove the input was dry: compare reverb-tail level after abrupt phrase ends in the stem and in the dry lead, and
+   report output level where the dry lead is silent. Write a manifest beside each conversion (input file, pitch-line
+   file, model, checkpoint, settings).
+7. Level-match everything and give me a page with the source, naive and clean, per section.
 ```
 
 ## Check it worked

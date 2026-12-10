@@ -17,7 +17,9 @@
 - timbre: `100 * exp(-d/K)`, d = MFCC 1-24 distance along a DTW path
 - pitch: `100 * exp(-cents/40)`; timing: `100 * exp(-ms/40)`; level: `100 * max(0, r)` of 10 ms loudness curves
 
-## Pronunciation
+## Pronunciation (optional add-on)
+The similarity score works without this. Add it when a word sounds wrong though pitch and timing measure fine.
+
 Distance between phoneme probabilities (20 ms frames) of target and take, per word, read against the distance
 between two of your own takes of the same word (the noise floor).
 
@@ -28,6 +30,10 @@ between two of your own takes of the same word (the noise floor).
 ## Artifacts
 - click: 2-12 kHz up more than 12 dB within 3 ms; dropout: more than 15 dB down for 15-80 ms inside a word;
   buzz: pitch jump over 4 semitones between frames
+
+## Using the numbers as coaching
+Every measure above also answers "why isn't my take working?". `guides/coaching.md` maps each one to what it usually
+means and what to try at the next session.
 
 ## What nothing here measures
 Tone, likeness to you, and whether it moves anyone. Those are yours.

@@ -17,7 +17,10 @@ Per word (target word plus or minus 60 ms, my audio on the same clock):
   level   correlation of the two 10 ms loudness curves               -> 100 * max(0, r)
   score = 0.40 timbre + 0.25 pitch + 0.20 timing + 0.15 level
 Section score = word scores weighted by word length.
-Print a table per section and list the ten lowest words with the part that drags each one down.
+Print a table per section and list the ten lowest words with the part that drags each one down, in plain words
+I can act on ("flat by 40 cents on every take", "sung 80 ms shorter than the target").
+Pronunciation and delivery measures are optional extras (prompt 4 in this folder); design the score so they can be
+added as extra columns later without changing these four parts.
 ```
 
 ## Check it worked

@@ -2,6 +2,9 @@
 
 **Goal:** measure the two things the similarity score misses: which sounds you sing, and how hard you sing them.
 
+Optional. The real-takes tools work without it. Add it when words sound "not right" though pitch and timing are
+fine, or when you want the agent to coach your pronunciation (`guides/coaching.md`).
+
 ## Prompt
 
 ```

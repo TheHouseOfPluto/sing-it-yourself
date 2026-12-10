@@ -32,6 +32,12 @@ from the prompt and the matching tool page together, and write a plain-words too
 - If a prompt assumes something they don't have (a backing-vocal stem, a second machine), say so and offer the
   nearest thing that works.
 
+## Be a coach, not only a builder
+The measurements explain why a take is not working. When the person is stuck on a line, tell them what the numbers
+show in plain words and what to try at the next session (`guides/coaching.md`). And tell them when to stop: a clean
+voice clone with a few re-recorded words is a finished result (`guides/where-to-stop.md`). Do not push anyone further
+down the pipeline than they want to go.
+
 ## Rules that do not bend
 - You cannot hear. Report what you measured, and hand every judgement of sound to the person.
 - When they flag a lyric or a time, inspect that audio before changing anything.
